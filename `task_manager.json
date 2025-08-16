@@ -1,0 +1,109 @@
+{
+  "boards": {
+    "Inbox": [
+      {
+        "title": "Visit Challa about substituting Remote Sensing",
+        "description": "Remote Sensing may get cancelled, substitute with 4 or 3 cred course asap",
+        "due": "2025-08-18 14:00",
+        "priority": "High",
+        "checked": false,
+        "created": "2025-08-15 16:00",
+        "subtasks": []
+      }
+    ],
+    "Coursework": [
+      {
+        "title": "CEM Labwork",
+        "description": "Experiment 1 writing + viva prep",
+        "due": "2025-08-19 16:00",
+        "priority": "High",
+        "checked": false,
+        "created": "2025-08-15 14:58",
+        "subtasks": [
+          {
+            "title": "Buy lab notebook from akshay",
+            "description": "",
+            "due": "2025-08-16 23:59",
+            "priority": "High",
+            "checked": false
+          },
+          {
+            "title": "Get lab manual printed from S9",
+            "description": "",
+            "due": "2025-08-16 23:59",
+            "priority": "Low",
+            "checked": false
+          },
+          {
+            "title": "Write shit and draw table",
+            "description": "",
+            "due": "2025-08-19 16:00",
+            "priority": "High",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "title": "EPANET basics",
+        "description": "Learn epanet basics for hydraulics tut",
+        "due": "2025-08-18 08:00",
+        "priority": "High",
+        "checked": false,
+        "created": "2025-08-15 15:08",
+        "subtasks": []
+      },
+      {
+        "title": "Hydraulics Labwork",
+        "description": "Write the readings of experiment 1 in a lab notebook",
+        "due": "2025-08-21 16:00",
+        "priority": "High",
+        "checked": false,
+        "created": "2025-08-15 15:22",
+        "subtasks": [
+          {
+            "title": "Buy lab notebook from akshay 2.0",
+            "description": "",
+            "due": "2025-08-16 23:59",
+            "priority": "High",
+            "checked": false
+          },
+          {
+            "title": "Write shit and draw table 2.0",
+            "description": "",
+            "due": "2025-08-21 16:00",
+            "priority": "High",
+            "checked": false
+          }
+        ]
+      },
+      {
+        "title": "Flumech tut test",
+        "description": "Slides till hydrostatic forces (tentative)",
+        "due": "2025-08-22 08:00",
+        "priority": "High",
+        "checked": false,
+        "created": "2025-08-15 15:52",
+        "subtasks": []
+      },
+      {
+        "title": "CEM tut test",
+        "description": "Slides till cement, hydration and SCM (tentative)",
+        "due": "2025-08-22 16:00",
+        "priority": "High",
+        "checked": false,
+        "created": "2025-08-15 15:54",
+        "subtasks": []
+      },
+      {
+        "title": "Revise for OS tut",
+        "description": "Slides till taught and tut material",
+        "due": "2025-08-20 23:59",
+        "priority": "Low",
+        "checked": false,
+        "created": "2025-08-15 15:57",
+        "subtasks": []
+      }
+    ]
+  },
+  "active_board": "Inbox"
+}
